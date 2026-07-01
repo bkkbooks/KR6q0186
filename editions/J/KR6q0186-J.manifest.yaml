@@ -1,0 +1,988 @@
+canonical_identifier: bkk:krp/KR6q0186/J/v1
+canonical_location: https://kanripo.org/bkk/KR6q0186/J/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 黃蘗無念禪師復問
+  identifiers:
+    krp: KR6q0186
+    cbeta: J20nB098
+    cbeta_old_id: J20nB098
+    authorityid: CA0005794
+    json_key: JB098
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/J/J20/J20nB098.xml
+    old_id: J20nB098
+  edition:
+    short: J
+assets:
+  parts:
+  - {seq: 0, filename: KR6q0186_000-J.yaml, hash: 'sha256:848e9fb3d308a6b899408a5bedf4f65bd952d8d7c1991d4cbc0c8fd86269ab27'}
+  - {seq: 1, filename: KR6q0186_001-J.yaml, hash: 'sha256:080e82a6eac1d795b6dc2fc1e715210845bb4396cf3b0e8d9ab7b528562ed784'}
+  - {seq: 2, filename: KR6q0186_002-J.yaml, hash: 'sha256:fb62c4092f1ca3e2d3b159f63115989dd914da982c03daa4c931434625d7558d'}
+  - {seq: 3, filename: KR6q0186_003-J.yaml, hash: 'sha256:a5c2e6144f19466f66275a3b76c734212d24998b61ca2d08d771f826979629aa'}
+  - {seq: 4, filename: KR6q0186_004-J.yaml, hash: 'sha256:b9de646a7ba850e42ce90aafe53b8674c4b1793d632bf857c7cbaf54d61c83be'}
+  - {seq: 5, filename: KR6q0186_005-J.yaml, hash: 'sha256:057000934492e90a69cdfee934dd15c58c5c2d1a16cbc8a00967800d7020be2b'}
+  - {seq: 6, filename: KR6q0186_006-J.yaml, hash: 'sha256:b153fd85b589916edc4eb219b85582a83bdbe6ac297def958e2bc3d85a57d18c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6q0186_000-J.markers.yaml, hash: 'sha256:aace435cf63da4bdfbd819fc816f90df3b40746e77ff0a2b7cf1c3e5402abec2'}
+  - {seq: 1, role: markers, filename: assets/KR6q0186_001-J.markers.yaml, hash: 'sha256:4c1acce9e4d44bfcabc5970617e5c78c9bbd7e03dbbb58f98afed2ac929fcebf'}
+  - {seq: 2, role: markers, filename: assets/KR6q0186_002-J.markers.yaml, hash: 'sha256:d7929c2764d6077aafe7e947dcf40faf991088dd8d685270bc0dbc9995db2128'}
+  - {seq: 3, role: markers, filename: assets/KR6q0186_003-J.markers.yaml, hash: 'sha256:4d83773459ab1d40c7246d67f8e0babd42bd1c0cc4ee8290a7680092ca5c8724'}
+  - {seq: 4, role: markers, filename: assets/KR6q0186_004-J.markers.yaml, hash: 'sha256:a064497f9bfb236f4f64bdc895d094909658d71028e38b0fc9b5ac27a8b72ee1'}
+  - {seq: 5, role: markers, filename: assets/KR6q0186_005-J.markers.yaml, hash: 'sha256:210fb27bdbac442cb10f01a647f7e0f063091ae9c31746ae697019154b7ce04f'}
+  - {seq: 6, role: markers, filename: assets/KR6q0186_006-J.markers.yaml, hash: 'sha256:fe7ab063ddd5f6756e697867a14332eacf0a8edebdf962e614b35dac5f8a1aa8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6q0186_J_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0186_J_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 醒昏錄原序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0186_J_000-mulu-3
+    span:
+    - front
+    - 331
+    - 331
+  label: 復問原序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0186_J_000-mulu-4
+    span:
+    - front
+    - 579
+    - 579
+  label: 目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0186_J_000-mulu-5
+    span:
+    - front
+    - 579
+    - 579
+  label: 上帙
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0186_J_000-mulu-6
+    span:
+    - front
+    - 869
+    - 869
+  label: 下帙
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6q0186_J_000-mulu-7
+    span:
+    - front
+    - 1139
+    - 1139
+  label: 復問一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-juan-start
+    span:
+    - body
+    - 0
+    - 6298
+  label: 黃蘗無念禪師復問卷之一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 復鄧太史定宇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-2
+    span:
+    - body
+    - 328
+    - 328
+  label: 復梅司馬衡湘
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-3
+    span:
+    - body
+    - 817
+    - 817
+  label: 復尼大士澹然
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-4
+    span:
+    - body
+    - 1528
+    - 1528
+  label: 復劉太史雲嶠
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-5
+    span:
+    - body
+    - 2011
+    - 2011
+  label: 復王憲副豐輿
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-6
+    span:
+    - body
+    - 3367
+    - 3367
+  label: 復方督學訒菴
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-7
+    span:
+    - body
+    - 4008
+    - 4008
+  label: 復袁考功石公
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-8
+    span:
+    - body
+    - 4969
+    - 4969
+  label: 復袁太史石浦
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-9
+    span:
+    - body
+    - 5084
+    - 5084
+  label: 復陶太史石簣
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-10
+    span:
+    - body
+    - 5439
+    - 5439
+  label: 復焦太史澹園
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-11
+    span:
+    - body
+    - 5951
+    - 5951
+  label: 復傅考功泰衡
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-12
+    span:
+    - body
+    - 6142
+    - 6142
+  label: 復李孝廉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6q0186_J_001-mulu-13
+    span:
+    - body
+    - 6298
+    - 6298
+  label: 復問二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-juan-start
+    span:
+    - body
+    - 0
+    - 6876
+  label: 黃蘗無念禪師復問卷之二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 復鄒司寇南皋
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-2
+    span:
+    - body
+    - 305
+    - 305
+  label: 復劉金吾延伯
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-3
+    span:
+    - body
+    - 654
+    - 654
+  label: 復岳司馬石帆
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-4
+    span:
+    - body
+    - 1173
+    - 1173
+  label: 復左督院心源
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-5
+    span:
+    - body
+    - 1405
+    - 1405
+  label: 復董太史思白
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-6
+    span:
+    - body
+    - 1604
+    - 1604
+  label: 復汪司馬靜峰
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-7
+    span:
+    - body
+    - 1817
+    - 1817
+  label: 復黃司馬季主
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-8
+    span:
+    - body
+    - 2196
+    - 2196
+  label: 復蔣文選蘭居
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-9
+    span:
+    - body
+    - 2472
+    - 2472
+  label: 復李太守文臺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-10
+    span:
+    - body
+    - 2973
+    - 2973
+  label: 復瞿太守洞觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-11
+    span:
+    - body
+    - 3111
+    - 3111
+  label: 復陳稽勳蠡源
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-12
+    span:
+    - body
+    - 3228
+    - 3228
+  label: 復顧孝廉
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-13
+    span:
+    - body
+    - 3400
+    - 3400
+  label: 復丘參將長孺
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-14
+    span:
+    - body
+    - 3860
+    - 3860
+  label: 復孫比部善長
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-15
+    span:
+    - body
+    - 4233
+    - 4233
+  label: 復蘇兵憲雲浦
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-16
+    span:
+    - body
+    - 4646
+    - 4646
+  label: 復胡侍御催景
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-17
+    span:
+    - body
+    - 4857
+    - 4857
+  label: 復陳少卿石泓
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-18
+    span:
+    - body
+    - 5386
+    - 5386
+  label: 復李司徒夢白
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6q0186_J_002-mulu-19
+    span:
+    - body
+    - 6876
+    - 6876
+  label: 復問三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-juan-start
+    span:
+    - body
+    - 0
+    - 6592
+  label: 黃蘗無念禪師復問卷之三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 復梅司馬長公
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-2
+    span:
+    - body
+    - 1448
+    - 1448
+  label: 復王司空墨池
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-3
+    span:
+    - body
+    - 2080
+    - 2080
+  label: 復潘兵部昭度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-4
+    span:
+    - body
+    - 2577
+    - 2577
+  label: 復喻文學淑余
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-5
+    span:
+    - body
+    - 2749
+    - 2749
+  label: 復中海禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-6
+    span:
+    - body
+    - 3045
+    - 3045
+  label: 復毛文學玄淑
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-7
+    span:
+    - body
+    - 3480
+    - 3480
+  label: 復李文學
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-8
+    span:
+    - body
+    - 3648
+    - 3648
+  label: 復鄧文學信之
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-9
+    span:
+    - body
+    - 4001
+    - 4001
+  label: 復王文學在明
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-10
+    span:
+    - body
+    - 4171
+    - 4171
+  label: 復樊居士山圖
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-11
+    span:
+    - body
+    - 5261
+    - 5261
+  label: 復高麗禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-12
+    span:
+    - body
+    - 5643
+    - 5643
+  label: 復天倪禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-13
+    span:
+    - body
+    - 6194
+    - 6194
+  label: 復岳司馬石帆
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6q0186_J_003-mulu-14
+    span:
+    - body
+    - 6592
+    - 6592
+  label: 醒昏錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-juan-start
+    span:
+    - body
+    - 0
+    - 7401
+  label: 黃蘗無念禪師醒昏錄卷之四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-2
+    span:
+    - body
+    - 3168
+    - 3168
+  label: 酬問
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-3
+    span:
+    - body
+    - 6855
+    - 6855
+  label: 偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-4
+    span:
+    - body
+    - 7035
+    - 7035
+  label: 牧牛圖頌
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-5
+    span:
+    - body
+    - 7041
+    - 7041
+  label: 尋牛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-6
+    span:
+    - body
+    - 7071
+    - 7071
+  label: 見跡
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-7
+    span:
+    - body
+    - 7101
+    - 7101
+  label: 捉獲
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-8
+    span:
+    - body
+    - 7131
+    - 7131
+  label: 調治
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-9
+    span:
+    - body
+    - 7161
+    - 7161
+  label: 純和
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-10
+    span:
+    - body
+    - 7191
+    - 7191
+  label: 歸家
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-11
+    span:
+    - body
+    - 7221
+    - 7221
+  label: 存人
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-12
+    span:
+    - body
+    - 7251
+    - 7251
+  label: 俱忘
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-13
+    span:
+    - body
+    - 7281
+    - 7281
+  label: 還源
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-14
+    span:
+    - body
+    - 7311
+    - 7311
+  label: 入廛
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6q0186_J_004-mulu-15
+    span:
+    - body
+    - 7401
+    - 7401
+  label: 附錄一
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-juan-start
+    span:
+    - body
+    - 0
+    - 7754
+  label: 黃蘗無念禪師附錄卷之五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 小傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-2
+    span:
+    - body
+    - 896
+    - 896
+  label: 贈無念上人序
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-3
+    span:
+    - body
+    - 1899
+    - 1899
+  label: 書龍湖圖贈無念上人
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-4
+    span:
+    - body
+    - 2350
+    - 2350
+  label: 無念上人誕辰
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-5
+    span:
+    - body
+    - 2623
+    - 2623
+  label: 贈別無念禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-6
+    span:
+    - body
+    - 2819
+    - 2819
+  label: 送無念禪師赴豫章請
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-7
+    span:
+    - body
+    - 2990
+    - 2990
+  label: 送無念禪師還楚
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-8
+    span:
+    - body
+    - 3236
+    - 3236
+  label: 贈無念禪師偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-9
+    span:
+    - body
+    - 3457
+    - 3457
+  label: 因無念禪師示客偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-10
+    span:
+    - body
+    - 3875
+    - 3875
+  label: 讀龍湖集寄懷念禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-11
+    span:
+    - body
+    - 4023
+    - 4023
+  label: 禪那歌
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-12
+    span:
+    - body
+    - 4459
+    - 4459
+  label: 贈無念禪師偈
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-13
+    span:
+    - body
+    - 4571
+    - 4571
+  label: 論禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-14
+    span:
+    - body
+    - 5139
+    - 5139
+  label: 再晤無念禪師紀事
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-15
+    span:
+    - body
+    - 5319
+    - 5319
+  label: 本住法頌壽念師八十
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-16
+    span:
+    - body
+    - 6238
+    - 6238
+  label: 開黃蘗山記
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-17
+    span:
+    - body
+    - 6472
+    - 6472
+  label: 法眼寺記
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-18
+    span:
+    - body
+    - 7273
+    - 7273
+  label: 護塔文
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6q0186_J_005-mulu-19
+    span:
+    - body
+    - 7754
+    - 7754
+  label: 附錄二
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0186_J_006-juan-start
+    span:
+    - body
+    - 0
+    - 2983
+  label: 黃蘗無念禪師附錄卷之六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0186_J_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 行由
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6q0186_J_006-mulu-2
+    span:
+    - body
+    - 2374
+    - 2374
+  label: 禮懺文
+  type: mulu
+  level: 1
+hash: sha256:1dd5026b298308f21e47ad1b9513b9f0af4861ab6739cf3c192a13bc4896cf5a
