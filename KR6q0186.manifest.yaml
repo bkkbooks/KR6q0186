@@ -21,7 +21,7 @@ editions:
 - short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0186_000.yaml, hash: 'sha256:257579cb66ba15cff4acf2d00478ee174e5d49977b27bd88ca1e3da53ce341fb'}
+  - {seq: 0, filename: KR6q0186_000.yaml, hash: 'sha256:d1073de41fb9c00d1f1f03c2a3dd012ba80112be381d9730f5bbedc4aabbd399'}
   - {seq: 1, filename: KR6q0186_001.yaml, hash: 'sha256:d783b4b6f8b61ebed491c0672a039d016e99d652aff0695b9b5b519cf96b4962'}
   - {seq: 2, filename: KR6q0186_002.yaml, hash: 'sha256:a0a587416419fb03a89a68740cbd70ee9799bb084e24e70163947d394ad7c10e'}
   - {seq: 3, filename: KR6q0186_003.yaml, hash: 'sha256:03bab37353869e7bdd48508e18f9288dcf4c9af05b16f4ed95fb055bfc1cd0be'}
@@ -29,7 +29,7 @@ assets:
   - {seq: 5, filename: KR6q0186_005.yaml, hash: 'sha256:1cf1912e87b5f4c2d61e5846645982511806237b7e93a9853f9e641269810a5b'}
   - {seq: 6, filename: KR6q0186_006.yaml, hash: 'sha256:1dfb9e7e51e319074eb02c9f41ba7a90d4fc9211cf8b19e7a54d9c2d2fa3a4d4'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0186_000.markers.yaml, hash: 'sha256:4e669bd61555854dcb74838fc7a0838a14e08ca9bb3a88007518474e0d4d854c'}
+  - {seq: 0, role: markers, filename: assets/KR6q0186_000.markers.yaml, hash: 'sha256:5e61b3c546ccd66ee38c28fb5cad637b064c20f17d1690b0301c97cb7d1db070'}
   - {seq: 1, role: markers, filename: assets/KR6q0186_001.markers.yaml, hash: 'sha256:a0af1c8bc91cb914ee072d0b1857abf3a49046f5cf32c4761a73d7aa755ce501'}
   - {seq: 2, role: markers, filename: assets/KR6q0186_002.markers.yaml, hash: 'sha256:59bbf7716ddec8b20937bd46a071976a6a0eb8f8cf72bb873e21fe237daece97'}
   - {seq: 3, role: markers, filename: assets/KR6q0186_003.markers.yaml, hash: 'sha256:6fe751730937ca4c23c99cef4d05115dce17867b91abce5743e5d76798eb3817'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0186_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0186_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 醒昏錄原序
@@ -61,7 +61,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0186_J_000-mulu-3
     span:
-    - front
+    - body
     - 331
     - 331
   label: 復問原序
@@ -71,7 +71,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0186_J_000-mulu-4
     span:
-    - front
+    - body
     - 579
     - 579
   label: 目錄
@@ -81,7 +81,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0186_J_000-mulu-5
     span:
-    - front
+    - body
     - 579
     - 579
   label: 上帙
@@ -91,7 +91,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0186_J_000-mulu-6
     span:
-    - front
+    - body
     - 869
     - 869
   label: 下帙
@@ -101,7 +101,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0186_J_000-mulu-7
     span:
-    - front
+    - body
     - 1139
     - 1139
   label: 復問一
@@ -987,7 +987,7 @@ table_of_contents:
   label: 禮懺文
   type: mulu
   level: 1
-hash: sha256:12334593f1e9f50ba4bddac7148ed5e6f6fc8a367eb4b0a0d482cfce375f6dea
+hash: sha256:3139544198bd7878bd80a9775cde0009e214cc0ddb4f2c8abbe4f7532eb1db0a
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
